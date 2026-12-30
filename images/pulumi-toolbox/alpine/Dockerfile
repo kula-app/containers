@@ -9,7 +9,7 @@ ARG GO_VERSION=1.26.0
 # renovate: datasource=github-releases depName=kubernetes/kubernetes versioning=loose
 ARG KUBECTL_VERSION=1.38.0
 # renovate: datasource=github-releases depName=pulumi/pulumi versioning=loose
-ARG PULUMI_VERSION=3.283.0
+ARG PULUMI_VERSION=3.284.0
 
 # ==================================================== DOWNLOAD BASE ===================================================
 
